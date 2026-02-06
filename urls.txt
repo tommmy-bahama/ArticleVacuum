@@ -1,0 +1,7 @@
+# ArticleVacuum - URL List
+# Add one URL per line
+# Lines starting with # are ignored
+
+https://nsin.mil/news/2024-06-10-xforce-2024-launch/
+
+# Add more URLs below:
